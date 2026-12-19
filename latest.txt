@@ -1,0 +1,10 @@
+# Shotty reads this file to see whether a newer version is ready.
+version=2.0.15
+note=Shotty tells you when a new version is ready and updates itself in one click
+note=Check for Updates… is in the menu and in Settings
+note=Pinning a screenshot closes its editor, so there's one copy on screen
+note=Right-click a pin and choose Edit to bring the editor back, markup still editable
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.15.dmg
+mac_sha256=8dc34bb43d1beb432c53f0fc2154588377f8351780673775cceee495c3b37cd8
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.15.exe
+windows_sha256=310b2167b265eb4b4e50f0f86726f7de3829775c295d195f03b80fa7b2488d81
