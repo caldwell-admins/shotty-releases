@@ -1,10 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.15
-note=Shotty tells you when a new version is ready and updates itself in one click
-note=Check for Updates… is in the menu and in Settings
-note=Pinning a screenshot closes its editor, so there's one copy on screen
-note=Right-click a pin and choose Edit to bring the editor back, markup still editable
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.15.dmg
-mac_sha256=8dc34bb43d1beb432c53f0fc2154588377f8351780673775cceee495c3b37cd8
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.15.exe
-windows_sha256=310b2167b265eb4b4e50f0f86726f7de3829775c295d195f03b80fa7b2488d81
+version=2.0.16
+note=The Copied to clipboard banner disappears on your first click or key press
+note=Settings opens right after a new version is installed
+note=Settings is simpler: the helper text beside the shortcut box is gone
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.16.dmg
+mac_sha256=20cd9c13ed1419acbab05d393a65ea886d8a67743575423a5db3f4356e6ce5a5
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.16.exe
+windows_sha256=fdd85d177d739bcb53c11ea4ddd11ba10251bfdc365b42e4d780ab5983687154

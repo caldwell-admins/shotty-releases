@@ -1,14 +1,13 @@
-# Shotty 2.0.15
+# Shotty 2.0.16
 
 ## What's new
-- Shotty tells you when a new version is ready and updates itself in one click
-- **Check for Updates…** is in the menu and in Settings
-- Pinning a screenshot closes its editor, so there's one copy on screen
-- Right-click a pin and choose **Edit** to bring the editor back, markup still editable
+- The Copied to clipboard banner disappears on your first click or key press
+- Settings opens right after a new version is installed
+- Settings is simpler: the helper text beside the shortcut box is gone
 
 ## Download
-- **Mac:** [Shotty-2.0.15.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.15.dmg)
-- **Windows:** [Shotty-Setup-2.0.15.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.15.exe)
+- **Mac:** [Shotty-2.0.16.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.16.dmg)
+- **Windows:** [Shotty-Setup-2.0.16.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.16.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
