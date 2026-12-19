@@ -1,9 +1,10 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.16
-note=The Copied to clipboard banner disappears on your first click or key press
-note=Settings opens right after a new version is installed
-note=Settings is simpler: the helper text beside the shortcut box is gone
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.16.dmg
-mac_sha256=20cd9c13ed1419acbab05d393a65ea886d8a67743575423a5db3f4356e6ce5a5
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.16.exe
-windows_sha256=fdd85d177d739bcb53c11ea4ddd11ba10251bfdc365b42e4d780ab5983687154
+version=2.0.17
+note=New Move hand in the toolbar: drag a shape, text or screenshot to move it (or hold Space)
+note=After Copy Text, a banner confirms the text was copied and is ready to paste
+note=Updates show up sooner: Shotty now checks every hour
+note=Mac: windows have the same padding on the right as on the left
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.17.dmg
+mac_sha256=71a6439cd6661e7935017f90145e6321188c563e286bf2cafe7c92b917af0d5b
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.17.exe
+windows_sha256=7cc35174ce34491f18d3e9e06d4e8793772313d2ce283c7fba3d423009030754

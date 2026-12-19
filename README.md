@@ -1,13 +1,14 @@
-# Shotty 2.0.16
+# Shotty 2.0.17
 
 ## What's new
-- The Copied to clipboard banner disappears on your first click or key press
-- Settings opens right after a new version is installed
-- Settings is simpler: the helper text beside the shortcut box is gone
+- New Move hand in the toolbar: drag a shape, text or screenshot to move it (or hold Space)
+- After Copy Text, a banner confirms the text was copied and is ready to paste
+- Updates show up sooner: Shotty now checks every hour
+- Mac: windows have the same padding on the right as on the left
 
 ## Download
-- **Mac:** [Shotty-2.0.16.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.16.dmg)
-- **Windows:** [Shotty-Setup-2.0.16.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.16.exe)
+- **Mac:** [Shotty-2.0.17.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.17.dmg)
+- **Windows:** [Shotty-Setup-2.0.17.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.17.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
