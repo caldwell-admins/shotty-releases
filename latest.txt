@@ -1,11 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.23
-note=New shortcut: capture the entire screen straight away (Shift+Command+2 on Mac, Ctrl+PrtScn on Windows)
-note=Copied to clipboard now appears above your screenshot, in light gray instead of black
-note=Copy every screenshot to the clipboard automatically is switched back on
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.23.dmg
-mac_sha256=3f5a870705d14fac4f4c840f99c803963dd51f70bcf719179226edf917844507
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.23.exe
-windows_sha256=5f47d28a496620d563444c00f17ca7cf3765a0c94d8197cf663ca2824a9ab454
+version=2.0.24
+note=Less empty space above your screenshot: the Copied to clipboard note is now a slim strip
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.24.dmg
+mac_sha256=8aa83bd1885c38dc279289b79e03edbd30047f520d941836c7099fc6ae14b027
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.24.exe
+windows_sha256=026bc5743d21edfbbfef378dfe53fb9f47a6362a34bbbd8493df7278e4d120a1
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
