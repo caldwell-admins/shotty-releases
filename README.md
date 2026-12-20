@@ -1,12 +1,13 @@
-# Shotty 2.0.25
+# Shotty 2.0.26
 
 ## What's new
-- Settings on one screen: two columns, so everything is visible without scrolling
-- Mac: a cleaner editor, with one plain background and the screenshot centred just below the toolbar
+- A new look for the editor, in light and dark (follows your computer, or choose in Settings)
+- Two tidy toolbar rows, with a History button beside Undo and Redo
+- The editor window fits your screenshot, with no big empty area around it
 
 ## Download
-- **Mac:** [Shotty-2.0.25.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.25.dmg)
-- **Windows:** [Shotty-Setup-2.0.25.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.25.exe)
+- **Mac:** [Shotty-2.0.26.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.26.dmg)
+- **Windows:** [Shotty-Setup-2.0.26.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.26.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
