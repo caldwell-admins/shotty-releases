@@ -1,14 +1,13 @@
-# Shotty 2.0.18
+# Shotty 2.0.19
 
 ## What's new
-- Fixed: the second toolbar row jumped for a moment after moving something
-- Arrow, rectangle and circle now start at size 8; the Pen keeps its own size
-- Recording bar: the time and Stop button are centered
-- Mac: Settings opens every time you open Shotty
+- New: Clear All Screenshots & Pins closes every open screenshot window and pin in one click
+- It's in Settings and in the Shotty menu
+- Nothing is deleted: everything stays in History and your Shotty folder
 
 ## Download
-- **Mac:** [Shotty-2.0.18.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.18.dmg)
-- **Windows:** [Shotty-Setup-2.0.18.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.18.exe)
+- **Mac:** [Shotty-2.0.19.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.19.dmg)
+- **Windows:** [Shotty-Setup-2.0.19.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.19.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.

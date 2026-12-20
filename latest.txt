@@ -1,10 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.18
-note=Fixed: the second toolbar row jumped for a moment after moving something
-note=Arrow, rectangle and circle now start at size 8; the Pen keeps its own size
-note=Recording bar: the time and Stop button are centered
-note=Mac: Settings opens every time you open Shotty
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.18.dmg
-mac_sha256=533e629b73cdaeb81b2d61e496282e046e8f8d86c3664e1c49f018ce5872f2ed
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.18.exe
-windows_sha256=f010030307fe71f714c56c2a0b4522a3adf9bc4078a4506cc3d2ce317307c485
+version=2.0.19
+note=New: Clear All Screenshots & Pins closes every open screenshot window and pin in one click
+note=It's in Settings and in the Shotty menu
+note=Nothing is deleted: everything stays in History and your Shotty folder
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.19.dmg
+mac_sha256=d0115cfdc11172c12d7e9e571c7f79a45aca3469f019630461ce9ac007f5ded1
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.19.exe
+windows_sha256=60a7cd125eea792e9b1aeb5d87e8a742f0bf65fc1e3d2d21e1d482965c87d41d
