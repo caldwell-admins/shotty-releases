@@ -1,13 +1,13 @@
-# Shotty 2.0.20
+# Shotty 2.0.21
 
 ## What's new
-- New: Shotty Help, a built-in guide to every feature (Help menu or tray menu)
-- New: Report a Bug or Request a Feature, a short form in Settings
-- After each update, Settings opens with a short What's New list
+- New screenshots start on a light gray backdrop with rounded corners and a shadow; change it or choose None and Shotty remembers
+- Mac: the editor is sharper, and pins open at full size when they fit
+- Windows: fixed the Settings window opening off to one side
 
 ## Download
-- **Mac:** [Shotty-2.0.20.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.20.dmg)
-- **Windows:** [Shotty-Setup-2.0.20.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.20.exe)
+- **Mac:** [Shotty-2.0.21.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.21.dmg)
+- **Windows:** [Shotty-Setup-2.0.21.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.21.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.

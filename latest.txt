@@ -1,9 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.20
-note=New: Shotty Help, a built-in guide to every feature (Help menu or tray menu)
-note=New: Report a Bug or Request a Feature, a short form in Settings
-note=After each update, Settings opens with a short What's New list
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.20.dmg
-mac_sha256=7468aac8476b82d459e54347d02f2291681295f82708de839b7775679cb5d168
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.20.exe
-windows_sha256=4a5ce41bd9e4d4096d70c28c3c524bd05db9f81b559e072742090f9d589d1540
+version=2.0.21
+note=New screenshots start on a light gray backdrop with rounded corners and a shadow; change it or choose None and Shotty remembers
+note=Mac: the editor is sharper, and pins open at full size when they fit
+note=Windows: fixed the Settings window opening off to one side
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.21.dmg
+mac_sha256=a89a82fb45b7626118abfc153c78616d9f06e04c0d89d8fd4b60093dfa70bd40
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.21.exe
+windows_sha256=daa2a077304705be7baa542f5373106c37e4b64ade3480da6c2671b0990f2cf1
