@@ -1,11 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.22
-note=Tidier Settings: Check for Updates is at the top right, and every button sits under its own heading
-note=Report form: a clear thank-you after you send a bug or feature request
-note=Windows: buttons in the report form and update window now sit at the right
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.22.dmg
-mac_sha256=85d00c07f0406d0f778d3f580d4bce09264cffefee67c6374f88eeafcb11dc6d
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.22.exe
-windows_sha256=04fe2eaf66136e011eacf6a337256592003ef96db4abb046c18299796891294d
+version=2.0.23
+note=New shortcut: capture the entire screen straight away (Shift+Command+2 on Mac, Ctrl+PrtScn on Windows)
+note=Copied to clipboard now appears above your screenshot, in light gray instead of black
+note=Copy every screenshot to the clipboard automatically is switched back on
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.23.dmg
+mac_sha256=3f5a870705d14fac4f4c840f99c803963dd51f70bcf719179226edf917844507
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.23.exe
+windows_sha256=5f47d28a496620d563444c00f17ca7cf3765a0c94d8197cf663ca2824a9ab454
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
