@@ -1,11 +1,12 @@
-# Shotty 2.0.24
+# Shotty 2.0.25
 
 ## What's new
-- Less empty space above your screenshot: the Copied to clipboard note is now a slim strip
+- Settings on one screen: two columns, so everything is visible without scrolling
+- Mac: a cleaner editor, with one plain background and the screenshot centred just below the toolbar
 
 ## Download
-- **Mac:** [Shotty-2.0.24.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.24.dmg)
-- **Windows:** [Shotty-Setup-2.0.24.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.24.exe)
+- **Mac:** [Shotty-2.0.25.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.25.dmg)
+- **Windows:** [Shotty-Setup-2.0.25.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.25.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
