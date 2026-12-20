@@ -1,9 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.19
-note=New: Clear All Screenshots & Pins closes every open screenshot window and pin in one click
-note=It's in Settings and in the Shotty menu
-note=Nothing is deleted: everything stays in History and your Shotty folder
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.19.dmg
-mac_sha256=d0115cfdc11172c12d7e9e571c7f79a45aca3469f019630461ce9ac007f5ded1
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.19.exe
-windows_sha256=60a7cd125eea792e9b1aeb5d87e8a742f0bf65fc1e3d2d21e1d482965c87d41d
+version=2.0.20
+note=New: Shotty Help, a built-in guide to every feature (Help menu or tray menu)
+note=New: Report a Bug or Request a Feature, a short form in Settings
+note=After each update, Settings opens with a short What's New list
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.20.dmg
+mac_sha256=7468aac8476b82d459e54347d02f2291681295f82708de839b7775679cb5d168
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.20.exe
+windows_sha256=4a5ce41bd9e4d4096d70c28c3c524bd05db9f81b559e072742090f9d589d1540

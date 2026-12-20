@@ -1,13 +1,13 @@
-# Shotty 2.0.19
+# Shotty 2.0.20
 
 ## What's new
-- New: Clear All Screenshots & Pins closes every open screenshot window and pin in one click
-- It's in Settings and in the Shotty menu
-- Nothing is deleted: everything stays in History and your Shotty folder
+- New: Shotty Help, a built-in guide to every feature (Help menu or tray menu)
+- New: Report a Bug or Request a Feature, a short form in Settings
+- After each update, Settings opens with a short What's New list
 
 ## Download
-- **Mac:** [Shotty-2.0.19.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.19.dmg)
-- **Windows:** [Shotty-Setup-2.0.19.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.19.exe)
+- **Mac:** [Shotty-2.0.20.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.20.dmg)
+- **Windows:** [Shotty-Setup-2.0.20.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.20.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
