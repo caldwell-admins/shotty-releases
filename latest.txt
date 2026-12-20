@@ -7,3 +7,5 @@ mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty
 mac_sha256=a89a82fb45b7626118abfc153c78616d9f06e04c0d89d8fd4b60093dfa70bd40
 windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.21.exe
 windows_sha256=daa2a077304705be7baa542f5373106c37e4b64ade3480da6c2671b0990f2cf1
+# Where bug and feature reports are sent (encoded).
+feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
