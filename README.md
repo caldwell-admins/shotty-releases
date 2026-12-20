@@ -1,14 +1,14 @@
-# Shotty 2.0.17
+# Shotty 2.0.18
 
 ## What's new
-- New Move hand in the toolbar: drag a shape, text or screenshot to move it (or hold Space)
-- After Copy Text, a banner confirms the text was copied and is ready to paste
-- Updates show up sooner: Shotty now checks every hour
-- Mac: windows have the same padding on the right as on the left
+- Fixed: the second toolbar row jumped for a moment after moving something
+- Arrow, rectangle and circle now start at size 8; the Pen keeps its own size
+- Recording bar: the time and Stop button are centered
+- Mac: Settings opens every time you open Shotty
 
 ## Download
-- **Mac:** [Shotty-2.0.17.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.17.dmg)
-- **Windows:** [Shotty-Setup-2.0.17.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.17.exe)
+- **Mac:** [Shotty-2.0.18.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.18.dmg)
+- **Windows:** [Shotty-Setup-2.0.18.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.18.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
