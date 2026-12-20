@@ -1,11 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.21
-note=New screenshots start on a light gray backdrop with rounded corners and a shadow; change it or choose None and Shotty remembers
-note=Mac: the editor is sharper, and pins open at full size when they fit
-note=Windows: fixed the Settings window opening off to one side
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.21.dmg
-mac_sha256=a89a82fb45b7626118abfc153c78616d9f06e04c0d89d8fd4b60093dfa70bd40
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.21.exe
-windows_sha256=daa2a077304705be7baa542f5373106c37e4b64ade3480da6c2671b0990f2cf1
-# Where bug and feature reports are sent (encoded).
-feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
+version=2.0.22
+note=Tidier Settings: Check for Updates is at the top right, and every button sits under its own heading
+note=Report form: a clear thank-you after you send a bug or feature request
+note=Windows: buttons in the report form and update window now sit at the right
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.22.dmg
+mac_sha256=85d00c07f0406d0f778d3f580d4bce09264cffefee67c6374f88eeafcb11dc6d
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.22.exe
+windows_sha256=04fe2eaf66136e011eacf6a337256592003ef96db4abb046c18299796891294d
