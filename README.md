@@ -1,13 +1,13 @@
-# Shotty 2.0.27
+# Shotty 2.0.28
 
 ## What's new
-- The editor now matches the approved Studio design, in light and dark
-- The window hugs your screenshot: no big gray area around it
-- Settings no longer cuts off buttons on the right (Mac)
+- Settings in cards, with switches, in light and dark
+- The "Copied" banner sits between the toolbar and your screenshot, with more room around the text
+- Window captures get just one backdrop (no second frame)
 
 ## Download
-- **Mac:** [Shotty-2.0.27.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.27.dmg)
-- **Windows:** [Shotty-Setup-2.0.27.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.27.exe)
+- **Mac:** [Shotty-2.0.28.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.28.dmg)
+- **Windows:** [Shotty-Setup-2.0.28.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.28.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.

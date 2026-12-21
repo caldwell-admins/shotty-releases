@@ -1,11 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.27
-note=The editor now matches the approved Studio design, in light and dark
-note=The window hugs your screenshot: no big gray area around it
-note=Settings no longer cuts off buttons on the right (Mac)
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.27.dmg
-mac_sha256=3da60f9e21f78770d40dfc1639d067824e98d523424a4cf6dbf72c3c18599a43
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.27.exe
-windows_sha256=d9b024ec3e5473d31492bfee8fe10fa218e8e7f704ab1cc6f6007b7a2ace4a28
+version=2.0.28
+note=Settings in cards, with switches, in light and dark
+note=The "Copied" banner sits between the toolbar and your screenshot, with more room around the text
+note=Window captures get just one backdrop (no second frame)
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.28.dmg
+mac_sha256=646e9cce6e140157fb66e742b17ad584c9b1b9ff292cdc7964593c6f120b2d3b
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.28.exe
+windows_sha256=70eb80115f2dc3e6a05a9232bd3f44d0296c111916dfa638af6e84979b485fa2
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
