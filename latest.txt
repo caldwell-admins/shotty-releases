@@ -1,11 +1,9 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.28
-note=Settings in cards, with switches, in light and dark
-note=The "Copied" banner sits between the toolbar and your screenshot, with more room around the text
-note=Window captures get just one backdrop (no second frame)
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.28.dmg
-mac_sha256=646e9cce6e140157fb66e742b17ad584c9b1b9ff292cdc7964593c6f120b2d3b
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.28.exe
-windows_sha256=70eb80115f2dc3e6a05a9232bd3f44d0296c111916dfa638af6e84979b485fa2
+version=2.0.29
+note=No more white panel behind window captures: just your one backdrop
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.29.dmg
+mac_sha256=90a74fbdcd65b79e915ef7f6e5c197adc2505c5fc350637cb84426c3b7492929
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.29.exe
+windows_sha256=8f3ec48d62d457037d6acb292e38008005de376a69e01fac48aefb8c436a293b
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
