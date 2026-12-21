@@ -1,11 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.30
-note=Drag pictures from Finder or Explorer into the editor to add them beside your screenshot
-note=While recording, everything outside the area is shaded, with a thin outline
-note=Tool tips on every tool after half a second, and a soft gray hover on every button
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.30.dmg
-mac_sha256=426c77ba0618c2fa12d3285fd42fe349633c21dbe5c381d8bf995c39c2cd35f0
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.30.exe
-windows_sha256=1c0cb614a4959929b5989d65a602d27b3347800b9ad7a3433cf2dc70f87a0407
+version=2.0.31
+note=History is grouped by day, and you can search by the words in your screenshots
+note=Right-click a screenshot to copy its text, remove it, or delete it (with Undo)
+note=Select several at once, drag screenshots out, and keep 30, 100 or 500 (Settings)
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.31.dmg
+mac_sha256=250d9962c6838143e5c02f7ae6f73b5d9f66350975da23ce45fb49522fe9739e
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.31.exe
+windows_sha256=7225ceb57aaf6c61a01b6c0db50982faa125004cb04ff103ef1a1cbbe474a394
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
