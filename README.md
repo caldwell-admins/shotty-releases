@@ -1,11 +1,12 @@
-# Shotty 2.0.32
+# Shotty 2.0.33
 
 ## What's new
-- Combine in the editor now uses the one History window, with your screenshot already picked as 1
-- Esc closes History
+- Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
+- Hold Option and drag anything to copy it; a new menu button holds Settings, Clear All and Help
+- Fit Together in Combine, a 30-frames recording option, a smaller click ripple
 
 ## Download
-- **Mac:** [Shotty-2.0.32.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.32.dmg)
+- **Mac:** [Shotty-2.0.33.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.33.dmg)
 - **Windows:** [Shotty-Setup-2.0.31.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.31.exe)
 
 ## Install
