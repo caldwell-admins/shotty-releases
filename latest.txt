@@ -1,10 +1,12 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.31
-note=History is grouped by day, and you can search by the words in your screenshots
-note=Right-click a screenshot to copy its text, remove it, or delete it (with Undo)
-note=Select several at once, drag screenshots out, and keep 30, 100 or 500 (Settings)
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.31.dmg
-mac_sha256=250d9962c6838143e5c02f7ae6f73b5d9f66350975da23ce45fb49522fe9739e
+version=2.0.32
+note=Combine in the editor now uses the one History window, with your screenshot already picked as 1
+note=Esc closes History
+mac_version=2.0.32
+mac_note=Combine in the editor now uses the one History window, with your screenshot already picked as 1
+mac_note=Esc closes History
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.32.dmg
+mac_sha256=205e48989004647c54064d15444cb6877fb115bb42c37d0c1d3e8625c5e4bedf
 windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.31.exe
 windows_sha256=7225ceb57aaf6c61a01b6c0db50982faa125004cb04ff103ef1a1cbbe474a394
 # Where bug and feature reports are sent (encoded).

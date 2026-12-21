@@ -1,12 +1,11 @@
-# Shotty 2.0.31
+# Shotty 2.0.32
 
 ## What's new
-- History is grouped by day, and you can search by the words in your screenshots
-- Right-click a screenshot to copy its text, remove it, or delete it (with Undo)
-- Select several at once, drag screenshots out, and keep 30, 100 or 500 (Settings)
+- Combine in the editor now uses the one History window, with your screenshot already picked as 1
+- Esc closes History
 
 ## Download
-- **Mac:** [Shotty-2.0.31.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.31.dmg)
+- **Mac:** [Shotty-2.0.32.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.32.dmg)
 - **Windows:** [Shotty-Setup-2.0.31.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.31.exe)
 
 ## Install
