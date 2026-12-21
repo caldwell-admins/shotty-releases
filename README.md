@@ -1,11 +1,13 @@
-# Shotty 2.0.29
+# Shotty 2.0.30
 
 ## What's new
-- No more white panel behind window captures: just your one backdrop
+- Drag pictures from Finder or Explorer into the editor to add them beside your screenshot
+- While recording, everything outside the area is shaded, with a thin outline
+- Tool tips on every tool after half a second, and a soft gray hover on every button
 
 ## Download
-- **Mac:** [Shotty-2.0.29.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.29.dmg)
-- **Windows:** [Shotty-Setup-2.0.29.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.29.exe)
+- **Mac:** [Shotty-2.0.30.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.30.dmg)
+- **Windows:** [Shotty-Setup-2.0.30.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.30.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
