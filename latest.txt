@@ -6,4 +6,4 @@ mac_sha256=90a74fbdcd65b79e915ef7f6e5c197adc2505c5fc350637cb84426c3b7492929
 windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.29.exe
 windows_sha256=8f3ec48d62d457037d6acb292e38008005de376a69e01fac48aefb8c436a293b
 # Where bug and feature reports are sent (encoded).
-feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
+feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
