@@ -1,14 +1,15 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.31
-note=Combine in the editor now uses the one History window, with your screenshot already picked as 1
-note=Esc closes History
+version=2.0.33
+note=Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
+note=Hold Ctrl and drag anything to copy it; a new ☰ menu button holds Settings, Clear All and Help
+note=Combine uses the one History window (Esc closes it), with Fit Together; plus a 30-frames recording option and a smaller click ripple
 mac_version=2.0.33
 mac_note=Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
 mac_note=Hold Option and drag anything to copy it; a new menu button holds Settings, Clear All and Help
 mac_note=Fit Together in Combine, a 30-frames recording option, a smaller click ripple
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.33.dmg
 mac_sha256=e5073cbd84b4b90018ebfed6c451628678639465e3b6afd9fd9a9bdf03fd7070
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.31.exe
-windows_sha256=7225ceb57aaf6c61a01b6c0db50982faa125004cb04ff103ef1a1cbbe474a394
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.33.exe
+windows_sha256=a47889eccb378c97a86e47875587edcb1747603409d3975152f66654d51101fe
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
