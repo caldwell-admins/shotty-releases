@@ -1,11 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.26
-note=A new look for the editor, in light and dark (follows your computer, or choose in Settings)
-note=Two tidy toolbar rows, with a History button beside Undo and Redo
-note=The editor window fits your screenshot, with no big empty area around it
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.26.dmg
-mac_sha256=5d36aa6c9637814aa8bd960654f8598c3103f7c94b2b1d31e19b77da20179dbc
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.26.exe
-windows_sha256=859d36f2a2be25f8cf931d036bc56cc542a377cde9c5d4272999e63dc5277e52
+version=2.0.27
+note=The editor now matches the approved Studio design, in light and dark
+note=The window hugs your screenshot: no big gray area around it
+note=Settings no longer cuts off buttons on the right (Mac)
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.27.dmg
+mac_sha256=3da60f9e21f78770d40dfc1639d067824e98d523424a4cf6dbf72c3c18599a43
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.27.exe
+windows_sha256=d9b024ec3e5473d31492bfee8fe10fa218e8e7f704ab1cc6f6007b7a2ace4a28
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z2hzeC8=
