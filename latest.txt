@@ -1,15 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.33
-note=Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
-note=Hold Ctrl and drag anything to copy it; a new ☰ menu button holds Settings, Clear All and Help
-note=Combine uses the one History window (Esc closes it), with Fit Together; plus a 30-frames recording option and a smaller click ripple
-mac_version=2.0.33
-mac_note=Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
-mac_note=Hold Option and drag anything to copy it; a new menu button holds Settings, Clear All and Help
-mac_note=Fit Together in Combine, a 30-frames recording option, a smaller click ripple
-mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.33.dmg
-mac_sha256=e5073cbd84b4b90018ebfed6c451628678639465e3b6afd9fd9a9bdf03fd7070
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.33.exe
-windows_sha256=a47889eccb378c97a86e47875587edcb1747603409d3975152f66654d51101fe
+version=2.0.34
+note=Live sound meter while recording: bouncing bars in the Stop bar show your microphone is working
+note=Test your microphone before you start: the bars also sit next to "Record my microphone"
+note=A red-crossed microphone in the Stop bar when the recording has no sound; on Mac, faster window screenshots
+mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.34.dmg
+mac_sha256=060b860015a9412332a2f17500114461159585f6b5c05ecd783ce1734a2ca52f
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe
+windows_sha256=d8260047a65ee3621f4dee496504ae2e7f21760b125a62d1f25653582f29b0ff
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=

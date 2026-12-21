@@ -1,13 +1,13 @@
-# Shotty 2.0.33
+# Shotty 2.0.34
 
 ## What's new
-- Right-click a screenshot to rotate, flip, copy its text or duplicate it; right-click a drawing for color and order
-- Hold Option and drag anything to copy it; a new menu button holds Settings, Clear All and Help
-- Fit Together in Combine, a 30-frames recording option, a smaller click ripple
+- Live sound meter while recording: bouncing bars in the Stop bar show your microphone is working
+- Test your microphone before you start: the bars also sit next to "Record my microphone"
+- A red-crossed microphone in the Stop bar when the recording has no sound; on Mac, faster window screenshots
 
 ## Download
-- **Mac:** [Shotty-2.0.33.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.33.dmg)
-- **Windows:** [Shotty-Setup-2.0.33.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.33.exe)
+- **Mac:** [Shotty-2.0.34.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.34.dmg)
+- **Windows:** [Shotty-Setup-2.0.34.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
