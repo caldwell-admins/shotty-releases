@@ -1,14 +1,12 @@
-# Shotty 2.0.39
+# Shotty 2.0.40
 
 ## What's new
-- Resize your webcam bubble: drag its edge, before or while recording
-- Video quality: choose 720p, 1080p or the sharper 1440p
-- No notifications in your video: they still pop up on your screen, but not in the recording
-- A second screenshot shortcut: set it in Settings
-- The faint Shotty mark is on videos and GIFs too
+- What you say goes in the action log: written down while you record, in between your clicks and keys
+- It happens on your Mac, and nothing is sent out. It needs macOS 26 or newer
+- Don't want it? Untick Write down what I say in the recording options
 
 ## Download
-- **Mac:** [Shotty-2.0.39.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.39.dmg)
+- **Mac:** [Shotty-2.0.40.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.40.dmg)
 - **Windows:** [Shotty-Setup-2.0.39.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.39.exe)
 
 ## Install
