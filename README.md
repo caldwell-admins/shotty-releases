@@ -1,14 +1,14 @@
-# Shotty 2.0.36
+# Shotty 2.0.37
 
 ## What's new
-- Watch your recording right away: it comes up ready to play when you stop
-- Trim and cut: drag the ends, or take out the middle and the rest closes up. The original stays
-- Pause and resume while recording
-- Computer sound and webcam bubble: two new choices in the recording options
-- 3 – 2 – 1 countdown, and a clearer microphone check before you start
+- See your webcam before you start: it comes up as soon as you tick the box, and you can drag it
+- Double-click to cut a recording, then drag a cut to move it, or click a piece and press Delete
+- Trimmed ends stay in place: what's cut off goes dark, and you can drag it back
+- Simpler recording window: no more Cut, Pin and Make a GIF buttons
+- Check for Updates finds a new version sooner
 
 ## Download
-- **Mac:** [Shotty-2.0.36.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.36.dmg)
+- **Mac:** [Shotty-2.0.37.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.37.dmg)
 - **Windows:** [Shotty-Setup-2.0.34.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe)
 
 ## Install
