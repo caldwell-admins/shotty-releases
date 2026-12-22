@@ -1,12 +1,14 @@
-# Shotty 2.0.38
+# Shotty 2.0.39
 
 ## What's new
-- Bigger video when a recording is done, so you see more while you edit
-- Resize the window: drag any edge or corner, and the video and the strip follow
-- Remembers the size you leave it at
+- Resize your webcam bubble: drag its edge, before or while recording
+- Video quality: choose 720p, 1080p or the sharper 1440p
+- No notifications in your video: they still pop up on your screen, but not in the recording
+- A second screenshot shortcut: set it in Settings
+- The faint Shotty mark is on videos and GIFs too
 
 ## Download
-- **Mac:** [Shotty-2.0.38.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.38.dmg)
+- **Mac:** [Shotty-2.0.39.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.39.dmg)
 - **Windows:** [Shotty-Setup-2.0.38.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.38.exe)
 
 ## Install
