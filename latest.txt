@@ -1,15 +1,18 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.34
-note=Live sound meter while recording: bouncing bars in the Stop bar show your microphone is working
-note=Test your microphone before you start: the bars also sit next to "Record my microphone"
-note=A red-crossed microphone in the Stop bar when the recording has no sound; on Mac, faster window screenshots
+version=2.0.38
+note=Watch, trim and cut a recording in one big window you can resize
+note=Pause and resume while recording, with a 3 – 2 – 1 countdown before it starts
+note=Record the computer's sound and show your webcam in a round bubble
+note=Pictures grow when you draw past the edge of the screenshot
+note=What's New has its own window, with earlier versions too
+note=Right-click in History to copy the text in a screenshot (OCR)
 mac_version=2.0.38
 mac_note=Bigger video when a recording is done, so you see more while you edit
 mac_note=Resize the window: drag any edge or corner, and the video and the strip follow
 mac_note=Remembers the size you leave it at
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.38.dmg
 mac_sha256=28be166b4923eb793614eecf0ea1343816a908a1fe9161d42ee8c9498722b7e8
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe
-windows_sha256=d8260047a65ee3621f4dee496504ae2e7f21760b125a62d1f25653582f29b0ff
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.38.exe
+windows_sha256=ca5c7f1bfa8fd3fb56d1605b6373d7ea22f35591557e0f2c614ef3a70098242b
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
