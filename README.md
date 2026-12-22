@@ -1,11 +1,12 @@
-# Shotty 2.0.41
+# Shotty 2.0.42
 
 ## What's new
-- Move the recording box: drag it by anything but its buttons, so it's never in your way
-- When you record a whole screen, it comes back where you left it
+- Move the crop box: drag it to the right spot, then press Return to crop
+- Resize it too: drag an edge or corner
+- Arrow keys nudge the box one pixel, or ten with Shift
 
 ## Download
-- **Mac:** [Shotty-2.0.41.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.41.dmg)
+- **Mac:** [Shotty-2.0.42.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.42.dmg)
 - **Windows:** [Shotty-Setup-2.0.40.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe)
 
 ## Install
