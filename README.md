@@ -1,14 +1,12 @@
-# Shotty 2.0.37
+# Shotty 2.0.38
 
 ## What's new
-- See your webcam before you start: it comes up as soon as you tick the box, and you can drag it
-- Double-click to cut a recording, then drag a cut to move it, or click a piece and press Delete
-- Trimmed ends stay in place: what's cut off goes dark, and you can drag it back
-- Simpler recording window: no more Cut, Pin and Make a GIF buttons
-- Check for Updates finds a new version sooner
+- Bigger video when a recording is done, so you see more while you edit
+- Resize the window: drag any edge or corner, and the video and the strip follow
+- Remembers the size you leave it at
 
 ## Download
-- **Mac:** [Shotty-2.0.37.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.37.dmg)
+- **Mac:** [Shotty-2.0.38.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.38.dmg)
 - **Windows:** [Shotty-Setup-2.0.34.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe)
 
 ## Install
