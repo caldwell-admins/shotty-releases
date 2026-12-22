@@ -1,11 +1,10 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.38
-note=Watch, trim and cut a recording in one big window you can resize
-note=Pause and resume while recording, with a 3 – 2 – 1 countdown before it starts
-note=Record the computer's sound and show your webcam in a round bubble
-note=Pictures grow when you draw past the edge of the screenshot
-note=What's New has its own window, with earlier versions too
-note=Right-click in History to copy the text in a screenshot (OCR)
+version=2.0.39
+note=Resize your webcam bubble: drag its edge, before or while recording
+note=Video quality: choose 720p, 1080p or the sharper 1440p
+note=Mute notifications while recording: Do Not Disturb goes on until you stop, then back as it was
+note=A second screenshot shortcut: set it in Settings
+note=The faint Shotty mark is on videos and GIFs too
 mac_version=2.0.39
 mac_note=Resize your webcam bubble: drag its edge, before or while recording
 mac_note=Video quality: choose 720p, 1080p or the sharper 1440p
@@ -14,7 +13,7 @@ mac_note=A second screenshot shortcut: set it in Settings
 mac_note=The faint Shotty mark is on videos and GIFs too
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.39.dmg
 mac_sha256=7f4344859be0d4f65fde81d4bcecc013b5206e2e2d777a6f46001c1f0ef36c80
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.38.exe
-windows_sha256=ca5c7f1bfa8fd3fb56d1605b6373d7ea22f35591557e0f2c614ef3a70098242b
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.39.exe
+windows_sha256=b811de6a40e378ffc214212308e97db51162e7c937ea9c7119b561cebbf500d2
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
