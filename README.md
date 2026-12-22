@@ -1,12 +1,11 @@
-# Shotty 2.0.40
+# Shotty 2.0.41
 
 ## What's new
-- What you say goes in the action log: written down while you record, in between your clicks and keys
-- It happens on your Mac, and nothing is sent out. It needs macOS 26 or newer
-- Don't want it? Untick Write down what I say in the recording options
+- Move the recording box: drag it by anything but its buttons, so it's never in your way
+- When you record a whole screen, it comes back where you left it
 
 ## Download
-- **Mac:** [Shotty-2.0.40.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.40.dmg)
+- **Mac:** [Shotty-2.0.41.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.41.dmg)
 - **Windows:** [Shotty-Setup-2.0.40.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe)
 
 ## Install
