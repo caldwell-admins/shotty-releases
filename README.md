@@ -1,12 +1,14 @@
-# Shotty 2.0.34
+# Shotty 2.0.35
 
 ## What's new
-- Live sound meter while recording: bouncing bars in the Stop bar show your microphone is working
-- Test your microphone before you start: the bars also sit next to "Record my microphone"
-- A red-crossed microphone in the Stop bar when the recording has no sound; on Mac, faster window screenshots
+- Pictures grow to fit your drawings: an arrow, bubble or magnifier that hangs past the edge gets white space around it instead of being cut off
+- Magnifier: thinner ring, and the lens moves beside the spot so you can see the original
+- What's New window with this version and up to 10 earlier ones
+- Copy Text (OCR) when you right-click a screenshot in History
+- The faint Shotty watermark is now always on, and the Help guide is tidier
 
 ## Download
-- **Mac:** [Shotty-2.0.34.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.34.dmg)
+- **Mac:** [Shotty-2.0.35.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.35.dmg)
 - **Windows:** [Shotty-Setup-2.0.34.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.34.exe)
 
 ## Install
