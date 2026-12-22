@@ -1,17 +1,15 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.39
-note=Resize your webcam bubble: drag its edge, before or while recording
-note=Video quality: choose 720p, 1080p or the sharper 1440p
-note=Mute notifications while recording: Do Not Disturb goes on until you stop, then back as it was
-note=A second screenshot shortcut: set it in Settings
-note=The faint Shotty mark is on videos and GIFs too
+version=2.0.40
+note=What you say goes in the action log: written down while you record, in between your clicks and keys
+note=Tick Write down what I say in the recording options. Shotty then gets its speech model once (142 MB)
+note=It happens on your computer, and nothing is sent out. English only for now
 mac_version=2.0.40
 mac_note=What you say goes in the action log: written down while you record, in between your clicks and keys
 mac_note=It happens on your Mac, and nothing is sent out. It needs macOS 26 or newer
 mac_note=Don't want it? Untick Write down what I say in the recording options
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.40.dmg
 mac_sha256=e8921525cf4ef1f9380763d131fead156d5a85c01a281f1da89f1ac3c9af257d
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.39.exe
-windows_sha256=b811de6a40e378ffc214212308e97db51162e7c937ea9c7119b561cebbf500d2
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe
+windows_sha256=ec776a6713dc7d20d15ca073f0c8d80a160fb2211b0412db8700a3e1281ead69
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
