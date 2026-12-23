@@ -1,12 +1,14 @@
-# Shotty 2.0.42
+# Shotty 2.1
 
 ## What's new
-- Move the crop box: drag it to the right spot, then press Return to crop
-- Resize it too: drag an edge or corner
-- Arrow keys nudge the box one pixel, or ten with Shift
+- Clean Up: see your old screenshots and videos, tick what can go, and move it to the Trash
+- Settings shows how big your Shotty folder is and what's in it
+- A warning when there are many: above 100 screenshots or 30 videos, and each time that doubles. Type your own numbers
+- After you trim a video, Shotty asks if the original may go
+- A hand pointer when you can move the recording box
 
 ## Download
-- **Mac:** [Shotty-2.0.42.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.0.42.dmg)
+- **Mac:** [Shotty-2.1.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.dmg)
 - **Windows:** [Shotty-Setup-2.0.40.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe)
 
 ## Install
