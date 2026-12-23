@@ -1,8 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.0.40
-note=What you say goes in the action log: written down while you record, in between your clicks and keys
-note=Tick Write down what I say in the recording options. Shotty then gets its speech model once (142 MB)
-note=It happens on your computer, and nothing is sent out. English only for now
+version=2.1
+note=Clean Up: see your old screenshots and videos, tick what can go, and move it to the Recycle Bin
+note=Settings shows how big your Shotty folder is and what's in it
+note=A warning when there are many: above 100 screenshots or 30 videos, and each time that doubles. Type your own numbers
+note=After you trim a video, Shotty asks if the original may go
+note=Move the recording box and the crop box: drag them to the right spot. Arrow keys nudge the crop
+note=Better at writing down what you say: about half as many mistakes. Shotty gets the new speech engine once (335 MB)
 mac_version=2.1
 mac_note=Clean Up: see your old screenshots and videos, tick what can go, and move it to the Trash
 mac_note=Settings shows how big your Shotty folder is and what's in it
@@ -11,7 +14,7 @@ mac_note=After you trim a video, Shotty asks if the original may go
 mac_note=A hand pointer when you can move the recording box
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.dmg
 mac_sha256=f345402070e7807cb2baa9277c8a61046694149e0120d2f3ecb9d32fd77d857e
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe
-windows_sha256=ec776a6713dc7d20d15ca073f0c8d80a160fb2211b0412db8700a3e1281ead69
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.exe
+windows_sha256=57bd1c1c3ba5e00376411a3812b69ee1ab042ef605e7e74cad8e58e67844e32a
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=

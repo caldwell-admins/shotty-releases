@@ -9,7 +9,7 @@
 
 ## Download
 - **Mac:** [Shotty-2.1.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.dmg)
-- **Windows:** [Shotty-Setup-2.0.40.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.0.40.exe)
+- **Windows:** [Shotty-Setup-2.1.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.exe)
 
 ## Install
 - **Mac:** open the download and drag Shotty into Applications. If macOS says it can't verify the app: System Settings → Privacy & Security → Open Anyway.
