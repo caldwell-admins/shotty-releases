@@ -1,15 +1,11 @@
-# Shotty 2.1.2
+# Shotty 2.1.3
 
 ## What's new
-- Feature: Preview in History. Click a screenshot to see it large on the right, go through them with the arrow keys, and double-click to edit
-- Fix: The video window no longer opens larger than your recording, so the video stays sharp. You can still make it larger yourself
-- Fix: Scrolling screenshots get the whole page, also with a video playing or a side menu that stays in place
-- Fix: A window screenshot on a backdrop no longer has a second gray frame around it
-- Fix: When a scrolling screenshot can't get the whole page, Shotty tells you the real reason
-- Fix: The update window no longer shows stray stars around the names
+- Feature: Choose your camera for the webcam bubble: pick it from the list when you start a recording, or right-click the bubble, also while recording. Shotty remembers it
+- Feature: A tidier record menu, in clear sections with switches. GIF is gone: every recording is a video
 
 ## Download
-- **Mac:** [Shotty-2.1.2.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.2.dmg)
+- **Mac:** [Shotty-2.1.3.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.3.dmg)
 - **Windows:** [Shotty-Setup-2.1.2.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.2.exe)
 
 ## Install
