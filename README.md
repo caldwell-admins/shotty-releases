@@ -1,11 +1,10 @@
-# Shotty 2.1.3
+# Shotty 2.1.4
 
 ## What's new
-- Feature: Choose your camera for the webcam bubble: pick it from the list when you start a recording, or right-click the bubble, also while recording. Shotty remembers it
-- Feature: A tidier record menu, in clear sections with switches. GIF is gone: every recording is a video
+- Fix: Minor UI improvements
 
 ## Download
-- **Mac:** [Shotty-2.1.3.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.3.dmg)
+- **Mac:** [Shotty-2.1.4.dmg](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.4.dmg)
 - **Windows:** [Shotty-Setup-2.1.3.exe](https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.3.exe)
 
 ## Install
