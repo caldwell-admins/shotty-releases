@@ -1,12 +1,11 @@
 # Shotty reads this file to see whether a newer version is ready.
-version=2.1.3
-note=Feature: Choose your camera for the webcam bubble: pick it from the list when you start a recording, or right-click the bubble, also while recording. Shotty remembers it
-note=Feature: A tidier record menu, in clear sections with switches. GIF is gone: every recording is a video
+version=2.1.4
+note=Fix: Minor UI improvements
 mac_version=2.1.4
 mac_note=Fix: Minor UI improvements
 mac=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-2.1.4.dmg
 mac_sha256=cb5476dbee964ebfeadb6688bb50f70b1ddd7605439495f8123244ccd1bf44f8
-windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.3.exe
-windows_sha256=c6b67af67ff986af1e992979ab29af9091cc994dfe6dedbcd088e17a4c088a1b
+windows=https://github.com/caldwell-admins/shotty-releases/raw/main/downloads/Shotty-Setup-2.1.4.exe
+windows_sha256=30d50ec282848dbc0406c70b34348be66e59dd12de22d6b45cc41b70ea9a6ab4
 # Where bug and feature reports are sent (encoded).
 feedback=aHR0cHM6Ly9ob29rcy56YXBpZXIuY29tL2hvb2tzL2NhdGNoLzE5OTUyNTQvNGl1Z3J3Ni8=
